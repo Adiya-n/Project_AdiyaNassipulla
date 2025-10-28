@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+
+{% block title %}{{ title }} — My Site{% endblock %}
+
+
+{% block content %}
+<style>
+    body {
+        background-color: #f8f9fa;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .about-container {
+        max-width: 600px;
+        margin: 50px auto;
+        background-color: #fff;
+        border-radius: 12px;
+        padding: 30px 40px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        line-height: 1.6;
+    }
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 16px;
+        color: #333;
+        margin: 6px 0;
+    }
+    a {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 500;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    .links {
+        margin-top: 20px;
+        text-align: center;
+    }
+</style>
+<div class="about-container">
+    <h1>About Us</h1>
+    <p>Some information about the site.</p>
+    <p>My name is Adiya. I'm student of ApecPetrotechnic</p>
+    <p>I'm 17 years old and now studing at 3rd course.</p>
+    <p>In my free time, I enjoy reading books, watching films and sleep sometimes.</p>
+    <p>Return to <a href="{% url 'main:home' %}">Home</a>.</p>
+    <p>Go to <a href="{% url 'main:resume' %}">Resume</a>.</p>
+</div>
+{% endblock %}

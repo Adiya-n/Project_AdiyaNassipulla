@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+
+{% block title %}{{ title }} — My Site{% endblock %}
+
+
+{% block content %}
+<style>
+    body {
+        background-color: #f8f9fa;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .home-container {
+        max-width: 600px;
+        margin: 50px auto;
+        background-color: #fff;
+        border-radius: 12px;
+        padding: 30px 40px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        line-height: 1.6;
+    }
+    h1, h3 {
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 16px;
+        color: #333;
+        margin: 6px 0;
+    }
+    a {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 500;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    .links {
+        margin-top: 20px;
+        text-align: center;
+    }
+</style>
+<div class="home-container">
+    <h1>Welcome to my Home page</h1>
+    <h3>This is Django project made by Adiya Nassipulla</h3>
+    <p>It is just <strong>Home</strong> page in Django.</p>
+    <p>You can find out more on the <strong>About Us</strong> and <strong>Resume</strong> page.</p>
+    <p>Go to <a href="{% url 'main:about' %}">About us</a>.</p>
+    <p>Go to <a href="{% url 'main:resume' %}">Resume</a>.</p>
+</div>
+
+{% endblock %}

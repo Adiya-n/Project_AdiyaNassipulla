@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ title }} — My Site{% endblock %}
+
+{% block content %}
+<style>
+    body {
+        background-color: #f8f9fa;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .resume-container {
+        max-width: 600px;
+        margin: 50px auto;
+        background-color: #fff;
+        border-radius: 12px;
+        padding: 30px 40px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        line-height: 1.6;
+    }
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 16px;
+        color: #333;
+        margin: 6px 0;
+    }
+    a {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 500;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    .links {
+        margin-top: 20px;
+        text-align: center;
+    }
+</style>
+
+<div class="resume-container">
+    <h1>Resume</h1>
+    <p><strong>Name:</strong> Adiya</p>
+    <p><strong>Surname:</strong> Nassipulla</p>
+    <p><strong>Age:</strong> 17</p>
+    <p><strong>Education:</strong> ApecPetrotechnic, 3rd course</p>
+    <p><strong>City:</strong> Atyrau</p>
+    <p><strong>Country:</strong> Kazakhstan</p>
+    <p><strong>Interests:</strong> Web development, programming, technology</p>
+    <p><strong>Hobbies:</strong> Reading books, watching films, sleeping</p>
+
+    <div class="links">
+        <p>Go to <a href="{% url 'main:about' %}">About Us</a> page.</p>
+        <p>Return to <a href="{% url 'main:home' %}">Home</a>.</p>
+    </div>
+</div>
+{% endblock %}
